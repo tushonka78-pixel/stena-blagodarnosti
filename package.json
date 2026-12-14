@@ -23,7 +23,6 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0",
-    "@cloudflare/workers-types": "^4.20261214.0",
     "typescript": "^5.9.0",
     "wrangler": "^4.0.0"
   }

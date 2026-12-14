@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "stena-blagodarnosti",
-      "database_id": "PASTE_D1_DATABASE_ID_HERE",
+      "database_id": "e82b4880-a285-4ebd-ad62-4e8b39418fe2",
       "migrations_dir": "migrations"
     }
   ]
